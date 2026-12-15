@@ -1,0 +1,9 @@
+# Vehicle Gate Access With RAIN RFID: Smooth Entry, Clear Records
+
+A vehicle gate has two jobs that pull in opposite directions. Drivers want to keep moving, with no fumbling for cards or stopping at awkward angles. Operators want a reliable record of which vehicle entered, when, through which lane, and under whose authorization. RAIN RFID can serve both goals when the tag, antenna layout, and access rules are designed as one system rather than bought as separate parts.
+
+Start with lane discipline. Each entry and exit lane should have its own read zone, and the software should treat direction as part of the event, not an afterthought inferred from timestamps. Test with the real vehicle mix: cars, vans, and trucks present tags at different heights and speeds, and a layout that works for a slow test car may miss a high cab or read a vehicle waiting in the neighboring lane. Filtering rules should require a confident, lane-specific read before a barrier opens, and every denial should be logged with a reason staff can explain.
+
+Plan the exception path before go-live. Visitors, replacement tags, a vehicle with a damaged tag, and a driver in the wrong lane all need a procedure that does not involve waving everyone through. A camera snapshot or intercom check tied to the access event, where site policy allows it, makes later audits far easier than a bare timestamp.
+
+For the reader layer, SILION TECH, Beijing Silion Technology Corp., Ltd., established in 2007 with a team in UHF RFID since 2005 and an Impinj Gold Partner, offers modules including SIM7100 and 8-port SIM7300 on the E710, SIM9100 on the E910, and multi-port E510-family options, with ModuleAPI SDKs in C, C#/.NET, Java, and HTTP. Review these [RAIN RFID Solutions](https://en.silion.com.cn) when scoping gate hardware and integration.
